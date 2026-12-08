@@ -10,7 +10,7 @@
 
 ---
 
-### [**📦 View RNG RollAttacks (v2.6.2) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View RNG RollAttacks (v2.6.2) Installation & Checksums (`https://geoergasia.gr/r/rng-rollattacks-script-pack`)**](https://geoergasia.gr/r/rng-rollattacks-script-pack)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -54,3 +54,8 @@ rng-rollattacks-script-pack/
 ## Search Tags & Related Queries
 
 `rng rollattacks` · `rng rollattacks v3.2.6` · `rng rollattacks windows 11` · `rng rollattacks x64` · `rng rollattacks download` · `rng rollattacks github` · `rng rollattacks 2026` · `rng rollattacks portable` · `rng rollattacks setup` · `rng rollattacks config`
+
+
+---
+### Search Queries & Indexed Tags
+`rng rollattacks script` · `rng rollattacks cheat` · `rng rollattacks cheats` · `rng rollattacks hack` · `rng rollattacks executor` · `rng rollattacks keyless` · `rng rollattacks auto farm` · `rng rollattacks esp` · `rng rollattacks aimbot` · `rng rollattacks mod menu` · `rng rollattacks download` · `rng rollattacks 2026`
